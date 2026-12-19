@@ -1,0 +1,6 @@
+{
+  "name": "Blaze Drop",
+  "description": "Fast-paced tactical battle royale with custom character skins, gloo walls, and live squad voice chat.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
